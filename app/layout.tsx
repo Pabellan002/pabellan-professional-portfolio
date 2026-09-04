@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Manrope, Newsreader } from 'next/font/google';
 import './globals.css';
+import './color-overrides.css';
 
 const manrope = Manrope({ variable: '--font-manrope', subsets: ['latin'] });
 const newsreader = Newsreader({ variable: '--font-newsreader', subsets: ['latin'] });
